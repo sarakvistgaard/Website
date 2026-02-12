@@ -1,0 +1,654 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* *************** Menu *********** */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background-color: #3b8bdb95;
+  box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
+}
+
+.logo img {
+  width: 50px;
+  height: 50px;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu li {
+  margin-right: 20px;
+}
+
+.menu li:last-child {
+  margin-right: 0;
+}
+
+.menu a {
+  display: block;
+  padding: 15px;
+  color: black;
+  text-decoration: none;
+  transition: color 0.3s;
+  text-align: end;
+  font-weight: 600;
+  letter-spacing: 0.05rem;
+}
+
+.menu a:hover {
+  color: #7f467f;
+}
+
+@media (max-width: 800px) {
+  .menu {
+    display: none;
+  }
+}
+
+/***************** Fonts *******************/
+
+@font-face {
+  font-family: "underubrik";
+  src:
+    url(fonts/noticiatext-bold-webfont.woff2) format("woff2"),
+    url(fonts/noticiatext-bold-webfont.woff) format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+.diplomata-regular {
+  font-family: "Diplomata", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.neuton-bold {
+  font-family: "Neuton", serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.barriecito-regular {
+  font-family: "Barriecito", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/***************** Farver *******************/
+
+.color1 {
+  color: #7f467f;
+}
+
+.color2 {
+  color: #88b9ea79;
+}
+
+.color3 {
+  color: #ca1ad3ae;
+}
+
+.color4 {
+  color: #e26117;
+}
+
+.color5 {
+  color: #005c5d52;
+}
+
+.color6 {
+  color: #005c5dee;
+}
+
+/**************** Kontinuerligt hele siden igennem **********************/
+
+body {
+  background-color: #88b9ea79;
+  padding: 3%;
+  margin-left: 1rem;
+  margin-right: 1rem;
+  line-height: 150%;
+}
+
+p {
+  margin-block: 1rem 2rem;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  letter-spacing: 0.05rem;
+  max-width: 65ch;
+}
+
+main {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+/********************* Forside **********************/
+
+h1 {
+  margin-block: 4rem 1.6rem;
+  color: black;
+  font-family: "Diplomata", serif;
+  font-weight: 900;
+  font-size: 2.7rem;
+  text-shadow: 8px 4px 8px #4f8ccaf3;
+  text-align: left;
+  padding: 3%;
+  margin-left: 0.01rem;
+  border-bottom: 1px solid black;
+}
+
+.tekstundertitel {
+  margin-block: 1rem 3rem;
+  font-family: "underubrik";
+  padding: 1.5%;
+  font-weight: 900;
+  font-size: 1.05rem;
+  text-align: left;
+  padding-bottom: 10%;
+}
+
+.linkforside {
+  color: black;
+  text-shadow: 1px 1px 1px rgba(127, 127, 135, 0.512);
+  text-decoration: none;
+  margin-block: 2rem 0.3rem;
+  padding: 1.5%;
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 1rem;
+  outline: 1px solid #ca1ad3ae;
+  background-color: #ca1ad320;
+  border-radius: 15px;
+}
+
+.linkforside:hover {
+  background-color: #7f467fb4;
+}
+
+.billedeforside {
+  margin-block: 0rem 3rem;
+  padding: 4%;
+  padding-inline: 2rem 2rem;
+  padding-bottom: 15%;
+}
+
+h2 {
+  margin-block: 3rem 1.5rem;
+  font-family: "underubrik";
+  text-align: left;
+  letter-spacing: 0.05rem;
+  color: #7f467f;
+  font-size: 2rem;
+  text-shadow: 0.5px 0px 0px black;
+}
+
+.niudafti {
+  font-size: 1rem;
+  margin-top: 2rem;
+}
+
+dl {
+  margin-block: 2rem 4rem;
+  padding: 3%;
+  outline: 3.5px dotted #7f467f;
+  border-radius: 4%;
+  line-height: 170%;
+  letter-spacing: 0.05rem;
+}
+
+dt {
+  color: #7f467f;
+  font-weight: 600;
+}
+
+dd {
+  color: #e26117;
+  font-weight: 500;
+}
+
+.billedebundforside {
+  padding-inline: 2rem 2rem;
+  margin-bottom: 4rem;
+}
+
+footer {
+  background-color: #005c5d52;
+  margin-bottom: 2rem;
+  padding: 3%;
+  outline: 2px solid #005c5dee;
+  border-radius: 2%;
+  color: #014b4c;
+  text-align: center;
+}
+
+/********************* Min computer **********************/
+
+.titelmincomputer {
+  color: #02162bf3;
+  margin-block: 3rem 3rem;
+  font-family: "Barriecito", system-ui;
+  font-size: 3rem;
+  text-shadow: 8px 4px 8px #4f8ccaf3;
+  text-align: center;
+  letter-spacing: 0.05rem;
+  border-bottom: 1px solid black;
+  padding-bottom: 10%;
+}
+
+.billedemincomputer {
+  padding-inline: 2rem 2rem;
+  border-bottom: 1px solid black;
+  padding-bottom: 10%;
+}
+
+.typeoverskrift {
+  margin-bottom: 2rem;
+}
+
+.tekstundertype {
+  margin-block: 1.5rem 6rem;
+}
+
+.specifikationer {
+  margin-block: 1.5rem 2rem;
+}
+
+.tekstbund {
+  margin-bottom: 6rem;
+}
+
+/********************* Operativsystemer **********************/
+
+.titeloperativ {
+  color: #02162bf3;
+  font-family: "Barriecito", system-ui;
+  font-size: 3rem;
+  text-shadow: 8px 4px 8px #4f8ccaf3;
+  text-align: center;
+  letter-spacing: 0.05rem;
+  margin-block: 3rem 3rem;
+  border-bottom: none;
+}
+
+.billedeoperativ {
+  margin-block: 3rem 2rem;
+  padding-inline: 1.5rem 1.5rem;
+  border-bottom: 1px solid black;
+  border-top: 1px solid black;
+  padding-bottom: 10%;
+  padding-top: 10%;
+}
+
+.macoperativ {
+  margin-block: 4rem 3rem;
+}
+
+.ikkealletænker {
+  padding-bottom: 5%;
+  margin-bottom: 0.5rem;
+}
+
+.idagersagen {
+  padding-bottom: 5%;
+  margin-block: 0.5rem 0.5rem;
+}
+
+.iskrivendestund {
+  margin-bottom: 4rem;
+  margin-top: 0.5rem;
+}
+
+.billede2operativ {
+  padding-inline: 1.5rem 1.5rem;
+  border-bottom: 1px solid black;
+  border-top: 1px solid black;
+  padding-bottom: 10%;
+  padding-top: 10%;
+}
+
+.windows {
+  margin-block: 4rem 3rem;
+}
+
+.framicrosoft {
+  padding-bottom: 5%;
+  margin-bottom: 0.5rem;
+}
+
+.encomputermed {
+  padding-bottom: 5%;
+  margin-block: 0.5rem 0.5rem;
+}
+
+.dererklart {
+  margin-bottom: 4rem;
+  margin-top: 0.5rem;
+}
+
+.billede3operativ {
+  padding-inline: 1.5rem 1.5rem;
+  border-bottom: 1px solid black;
+  border-top: 1px solid black;
+  padding-bottom: 10%;
+  padding-top: 10%;
+}
+
+.tablets {
+  margin-block: 4rem 2rem;
+}
+
+.hvisduhar {
+  padding-bottom: 5%;
+  margin-bottom: 0.5rem;
+}
+
+.nogletech {
+  margin-top: 0.5rem;
+  margin-bottom: 6rem;
+}
+
+/********************* Komponenter **********************/
+
+.titelkom {
+  color: #02162bf3;
+  font-family: "Barriecito", system-ui;
+  font-size: 3rem;
+  text-shadow: 8px 4px 8px #4f8ccaf3;
+  text-align: center;
+  letter-spacing: 0.05rem;
+  margin-block: 3rem 3rem;
+  border-bottom: none;
+}
+
+.billedekom {
+  margin-block: 3rem 2rem;
+  padding-inline: 1.5rem 1.5rem;
+  border-bottom: 1px solid black;
+  border-top: 1px solid black;
+  padding-bottom: 10%;
+  padding-top: 10%;
+}
+
+.vigtigekom {
+  margin-block: 4rem 3rem;
+}
+
+.cpuener {
+  margin-bottom: 2rem;
+}
+
+.gpukandu {
+  margin-bottom: 2rem;
+}
+
+.ramsomvi {
+  margin-bottom: 4rem;
+}
+
+.billede2kom {
+  padding-inline: 1.5rem 1.5rem;
+  border-top: 1px solid black;
+  padding-bottom: 5%;
+  padding-top: 10%;
+}
+
+.billede3kom {
+  padding-inline: 1.5rem 1.5rem;
+  border-bottom: 1px solid black;
+  padding-bottom: 10%;
+  padding-top: 5%;
+}
+
+.køling {
+  margin-block: 4rem 2.5rem;
+}
+
+.luftkøling {
+  margin-top: 3.5rem;
+  color: #7f467f;
+}
+
+.vandkøling {
+  margin-top: 3rem;
+  color: #7f467f;
+}
+
+.skaldin {
+  margin-bottom: 4rem;
+}
+
+.billede4kom {
+  padding-inline: 1.5rem 1.5rem;
+  border-top: 1px solid black;
+  padding-bottom: 5%;
+  padding-top: 10%;
+}
+
+.billede5kom {
+  padding-inline: 1.5rem 1.5rem;
+  border-bottom: 1px solid black;
+  padding-bottom: 10%;
+  padding-top: 5%;
+}
+
+.motherboard {
+  margin-block: 4rem 2.5rem;
+}
+
+.bundkortet {
+  margin-bottom: 2rem;
+}
+
+.billede6 {
+  padding-inline: 1.5rem 1.5rem;
+  padding-bottom: 10%;
+  padding-top: 5%;
+  margin-bottom: 6rem;
+}
+
+/********************* Galleri **********************/
+
+.titelgalleri {
+  color: #02162bf3;
+  font-family: "Barriecito", system-ui;
+  font-size: 3rem;
+  text-shadow: 8px 4px 8px #4f8ccaf3;
+  text-align: center;
+  letter-spacing: 0.05rem;
+  margin-block: 3rem 3rem;
+  border-bottom: none;
+}
+
+.udseende {
+  border-top: 1px solid black;
+  margin-block: 3rem 1rem;
+  padding-bottom: 3%;
+  padding-top: 12%;
+}
+
+.galleri1 {
+  outline: 1px solid black;
+  padding: 5px;
+  margin-block: 1rem 1rem;
+}
+
+.galleri2 {
+  outline: 1px solid black;
+  padding: 5px;
+  margin-block: 1rem 1rem;
+}
+
+.galleri3 {
+  outline: 1px solid black;
+  padding: 5px;
+  margin-block: 1rem 1rem;
+}
+
+.galleri4 {
+  outline: 1px solid black;
+  padding: 5px;
+  margin-block: 1rem 1rem;
+}
+
+.galleri5 {
+  outline: 1px solid black;
+  padding: 5px;
+  margin-block: 1rem 1rem;
+}
+
+.galleri6 {
+  outline: 1px solid black;
+  padding: 5px;
+  margin-block: 1rem 1rem;
+}
+
+/* ************************ @media ************************* */
+
+@media (min-width: 1000px) {
+  /* *************** Forside **************** */
+  .divunderubrikforside {
+    margin-top: 1rem;
+    padding-top: 1%;
+  }
+
+  .tekstundertitel {
+    margin-bottom: 0;
+    padding-bottom: 5%;
+  }
+
+  .divbilledeforside {
+    margin-top: 1rem;
+    padding-top: 1%;
+  }
+
+  .linkforside {
+    margin-top: 1rem;
+  }
+
+  .htoforside {
+    margin-top: 0rem;
+  }
+
+  .niudafti {
+    padding-bottom: 5%;
+  }
+
+  .billedebundforside {
+    padding: 0 0 0 0;
+  }
+  /* *************** Min computer ************ */
+
+  .titelmincomputer {
+    text-align: left;
+    padding-bottom: 5%;
+  }
+
+  .billedemincomputer {
+    padding: 0 0 0 0;
+    border-bottom: none;
+    margin-bottom: 4rem;
+  }
+
+  .tekstundertype {
+    margin-bottom: 3.5rem;
+  }
+
+  .typeoverskrift {
+    margin-top: 0rem;
+    margin-bottom: 2rem;
+  }
+
+  .tekstbund {
+    margin-top: 0rem;
+  }
+
+  .computerliste {
+    padding-left: 3%;
+  }
+  /* ************* Operativsystemer ************ */
+
+  .titeloperativ {
+    border-bottom: 1px solid black;
+    text-align: left;
+  }
+  .billedeoperativ {
+    border-bottom: none;
+    border-top: none;
+    padding-top: 0%;
+  }
+  .billede2operativ {
+    border-bottom: none;
+    border-top: none;
+  }
+  .billede3operativ {
+    border-bottom: none;
+    border-top: none;
+    padding: 0 0 0 0;
+    margin-top: 3rem;
+  }
+
+  .macoperativ {
+    margin-top: 3rem;
+  }
+
+  .windows {
+    margin-top: 1.6rem;
+  }
+
+  /* ************** Komponenter **************** */
+
+  .flex_col :last-child {
+    margin-bottom: 1rem;
+  }
+
+  .titelkom {
+    text-align: left;
+    padding-left: 2%;
+  }
+
+  /* ************* Galleri ************** */
+
+  .udseende {
+    border-top: none;
+    padding-top: 0%;
+  }
+
+  .titelgalleri {
+    padding-top: 0%;
+    text-align: left;
+  }
+
+  .grid_1-1-1-1 img {
+    outline: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .grid_1-1-1-1 {
+    margin-bottom: 3rem;
+  }
+}
